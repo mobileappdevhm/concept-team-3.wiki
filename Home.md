@@ -1,4 +1,4 @@
-Welcome to the concept-team-3 wiki!
+Welcome to the concept-team-3 wiki!</br>
 During the concept phase we created different prototypes to get a better idea of what the final app should look like.
 Personas:
 [american student](https://github.com/mobileappdevhm/concept-team-3/blob/master/personas/American%20student%20Persona.pdf)
