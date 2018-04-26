@@ -9,4 +9,4 @@ Personas:
 Storyboards:    
 * [search function](https://github.com/mobileappdevhm/concept-team-3/blob/master/Storyboarding/byFlorian.pdf)  
 * [language learning function](https://github.com/mobileappdevhm/concept-team-3/blob/master/Storyboarding/byJack.pdf)   
-* [notification function](https://github.com/mobileappdevhm/concept-team-3/blob/master/Storyboarding/byLeon.pdf)  
+* [notification function](https://github.com/mobileappdevhm/concept-team-3/blob/master/Storyboarding/byLeon.pdf)    
